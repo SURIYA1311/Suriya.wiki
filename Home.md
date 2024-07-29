@@ -3,6 +3,8 @@
 *  create the github account
 *  create the public repo as (Suriya)
 
+type these commands in command prompt or powershell
+
 * git init
 * git add Todolist.txt
 * git config --global user.email suriya.sakthivel606@gmail.com
